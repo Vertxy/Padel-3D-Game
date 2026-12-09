@@ -1,3 +1,6 @@
+Code = PadelGme_3D_v6.zip
+Game exe = Padel_Game.zip
+
 PADEL GAME 3D
 C++ and OpenGL 3.3
 
